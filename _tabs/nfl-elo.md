@@ -15,17 +15,17 @@ Current NFL Elo rankings as of **latest available update**.
 | 2 | SF | 1165.65 | +30.13 | +0 | NFC | NFC West |
 | 3 | CHI | 1146.47 | +17.38 | +2 | NFC | NFC North |
 | 4 | SEA | 1132.25 | +10.92 | -1 | NFC | NFC West |
-| 5 | DEN | 1130.97 | +9.64 | -1 | AFC | AFC West |
-| 6 | LA | 1128.46 | +18.19 | +2 | NFC | NFC West |
-| 7 | JAX | 1112.08 | -26.74 | +0 | AFC | AFC South |
-| 8 | DET | 1106.42 | -17.38 | -2 | NFC | NFC North |
+| 5 | LA | 1128.46 | +18.19 | +3 | NFC | NFC West |
+| 6 | JAX | 1112.08 | -26.74 | +1 | AFC | AFC South |
+| 7 | DET | 1106.42 | -17.38 | -1 | NFC | NFC North |
+| 8 | DEN | 1090.74 | -40.23 | -4 | AFC | AFC West |
 | 9 | CIN | 1085.81 | -15.60 | +1 | AFC | AFC North |
 | 10 | KC | 1082.99 | -8.59 | -1 | AFC | AFC West |
 | 11 | MIN | 1082.51 | -30.13 | +0 | NFC | NFC North |
-| 12 | HOU | 1036.53 | +17.87 | +1 | AFC | AFC South |
-| 13 | NE | 1023.19 | -29.68 | +1 | AFC | AFC East |
-| 14 | GB | 1021.31 | -18.19 | -2 | NFC | NFC North |
-| 15 | PIT | 1018.97 | -19.34 | +0 | AFC | AFC North |
+| 12 | PIT | 1059.20 | +40.23 | +3 | AFC | AFC North |
+| 13 | HOU | 1036.53 | +17.87 | +0 | AFC | AFC South |
+| 14 | NE | 1023.19 | -29.68 | +0 | AFC | AFC East |
+| 15 | GB | 1021.31 | -18.19 | -3 | NFC | NFC North |
 | 16 | NYG | 991.88 | +26.74 | +0 | NFC | NFC East |
 | 17 | TB | 987.43 | -14.10 | +0 | NFC | NFC South |
 | 18 | DAL | 966.79 | -9.11 | +0 | NFC | NFC East |
@@ -56,7 +56,7 @@ NFL Week 12: forecasts as of **2026-11-25**.
 | 2026-11-26 | CHI | DET | 1129.09 | 1123.80 | 46.6% | 53.4% | -1.0 | CHI |
 | 2026-11-26 | PHI | DAL | 912.81 | 975.90 | 37.0% | 63.0% | -4.0 | PHI |
 | 2026-11-26 | KC | BUF | 1091.58 | 1187.55 | 32.8% | 67.2% | -5.5 | BUF |
-| 2026-11-27 | DEN | PIT | 1130.97 | 1018.97 | 61.7% | 38.3% | +3.5 | TBD |
+| 2026-11-27 | DEN | PIT | 1130.97 | 1018.97 | 61.7% | 38.3% | +3.5 | PIT |
 | 2026-11-29 | ATL | MIN | 928.15 | 1082.51 | 25.8% | 74.2% | -8.0 | TBD |
 | 2026-11-29 | BAL | HOU | 932.21 | 1036.53 | 31.7% | 68.3% | -6.0 | TBD |
 | 2026-11-29 | NO | CIN | 900.87 | 1085.81 | 22.6% | 77.4% | -9.5 | TBD |
