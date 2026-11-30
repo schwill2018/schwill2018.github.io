@@ -8,51 +8,51 @@ categories: [sports]
 tags: [Sports Analytics, Premier League, Elo Ratings, Forecasting]
 ---
 
-Current Premier League Elo rankings as of **2026-11-29**.
+Current Premier League Elo rankings as of **2026-11-30**.
 
 Latest completed match in the source: **2026-11-29**.
 
 | Rank | Team | Elo | Elo Δ | Rank Δ |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | Arsenal | 1334.37 | -7.14 | +0 |
-| 2 | Man City | 1270.24 | -8.86 | +0 |
+| 1 | Arsenal | 1329.57 | -4.80 | +0 |
+| 2 | Man City | 1275.04 | +4.80 | +0 |
 | 3 | Liverpool | 1216.26 | -2.89 | +0 |
-| 4 | Bournemouth | 1209.34 | +10.33 | +1 |
-| 5 | Brentford | 1186.89 | +30.86 | +1 |
-| 6 | Brighton | 1180.79 | -21.11 | -2 |
+| 4 | Bournemouth | 1209.34 | +10.33 | +0 |
+| 5 | Brentford | 1186.89 | +30.86 | +0 |
+| 6 | Brighton | 1180.79 | -21.11 | +0 |
 | 7 | Leeds | 1151.10 | +10.45 | +0 |
 | 8 | Aston Villa | 1132.21 | -5.26 | +0 |
-| 9 | Newcastle | 1100.27 | +21.11 | +4 |
+| 9 | Newcastle | 1100.27 | +21.11 | +0 |
 | 10 | Nott&#x27;m Forest | 1095.75 | +9.70 | +0 |
-| 11 | Tottenham | 1086.21 | +21.98 | +4 |
-| 12 | Everton | 1081.48 | +2.89 | +2 |
-| 13 | Man United | 1075.71 | -30.86 | -4 |
-| 14 | Chelsea | 1071.02 | -9.70 | -3 |
-| 15 | Fulham | 1069.42 | -10.33 | -3 |
-| 16 | Hull | 1023.89 | +14.30 | +1 |
-| 17 | Sunderland | 1005.74 | -21.98 | -1 |
+| 11 | Tottenham | 1086.21 | +21.98 | +0 |
+| 12 | Everton | 1081.48 | +2.89 | +0 |
+| 13 | Man United | 1075.71 | -30.86 | +0 |
+| 14 | Chelsea | 1071.02 | -9.70 | +0 |
+| 15 | Fulham | 1069.42 | -10.33 | +0 |
+| 16 | Hull | 1023.89 | +14.30 | +0 |
+| 17 | Sunderland | 1005.74 | -21.98 | +0 |
 | 18 | Coventry | 987.21 | -10.45 | +0 |
 | 19 | Crystal Palace | 968.46 | -14.30 | +0 |
 | 20 | Ipswich | 934.93 | +5.26 | +0 |
 
-Elo Δ is the change from each team's latest completed game this season. Rank Δ is places gained (+) or lost (−) since the start of Matchday 12; 0 means unchanged.
+Elo Δ is the change from each team's latest completed game this season. Rank Δ is places gained (+) or lost (−) since the start of Matchday 13; 0 means unchanged.
 
 ## Weekly Predictions
 
-Matchday **12 of 38**. Kickoff times are UK local time.
+Matchday **13 of 38**. Kickoff times are UK local time.
 
 | Date | Time | Away | Home | Away Elo | Home Elo | Away Win Probability | Home Win Probability | Home Spread | Forecast Date | Outcome |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| 2026-11-27 | 20:00 | Chelsea | Nott&#x27;m Forest | 1080.72 | 1086.05 | 40.0% | 60.0% | -0.5 | 2026-11-24 | Nott&#x27;m Forest (3–2 home–away) |
-| 2026-11-28 | 15:00 | Coventry | Leeds | 997.66 | 1140.65 | 23.2% | 76.8% | -1.0 | 2026-11-24 | Leeds (3–0 home–away) |
-| 2026-11-28 | 15:00 | Brentford | Man United | 1156.03 | 1106.57 | 47.8% | 52.2% | -0.0 | 2026-11-24 | Brentford (0–4 home–away) |
-| 2026-11-28 | 17:30 | Aston Villa | Ipswich | 1137.47 | 929.67 | 69.5% | 30.5% | +0.5 | 2026-11-24 | Draw (2–2 home–away) |
-| 2026-11-29 | 12:00 | Liverpool | Everton | 1219.15 | 1078.58 | 60.7% | 39.3% | +0.5 | 2026-11-24 | Draw (1–1 home–away) |
-| 2026-11-29 | 14:05 | Newcastle | Brighton | 1079.17 | 1201.89 | 25.3% | 74.7% | -1.0 | 2026-11-24 | Newcastle (0–1 home–away) |
-| 2026-11-29 | 14:05 | Hull | Crystal Palace | 1009.59 | 982.76 | 44.5% | 55.5% | -0.0 | 2026-11-24 | Hull (2–3 home–away) |
-| 2026-11-29 | 14:05 | Bournemouth | Fulham | 1199.01 | 1079.75 | 57.7% | 42.3% | +0.0 | 2026-11-24 | Bournemouth (1–2 home–away) |
-| 2026-11-29 | 14:05 | Tottenham | Sunderland | 1064.23 | 1027.72 | 45.9% | 54.1% | -0.0 | 2026-11-24 | Tottenham (0–2 home–away) |
-| 2026-11-29 | 16:30 | Man City | Arsenal | 1270.24 | 1334.37 | 32.2% | 67.8% | -0.5 | 2026-11-24 | TBD |
+| 2026-12-01 | 20:00 | Ipswich | Coventry | 934.93 | 987.21 | 33.7% | 66.3% | -0.5 | 2026-11-30 | TBD |
+| 2026-12-02 | 19:30 | Crystal Palace | Chelsea | 968.46 | 1071.02 | 27.6% | 72.4% | -0.5 | 2026-11-30 | TBD |
+| 2026-12-02 | 19:30 | Nott&#x27;m Forest | Hull | 1095.75 | 1023.89 | 51.0% | 49.0% | +0.0 | 2026-11-30 | TBD |
+| 2026-12-02 | 19:30 | Sunderland | Liverpool | 1005.74 | 1216.26 | 17.0% | 83.0% | -1.0 | 2026-11-30 | TBD |
+| 2026-12-02 | 19:30 | Leeds | Man City | 1151.10 | 1275.04 | 25.2% | 74.8% | -1.0 | 2026-11-30 | TBD |
+| 2026-12-02 | 20:15 | Everton | Aston Villa | 1081.48 | 1132.21 | 33.9% | 66.1% | -0.5 | 2026-11-30 | TBD |
+| 2026-12-02 | 20:15 | Brighton | Bournemouth | 1180.79 | 1209.34 | 36.9% | 63.1% | -0.5 | 2026-11-30 | TBD |
+| 2026-12-02 | 20:15 | Arsenal | Brentford | 1329.57 | 1186.89 | 61.0% | 39.0% | +0.5 | 2026-11-30 | TBD |
+| 2026-12-02 | 20:15 | Man United | Newcastle | 1075.71 | 1100.27 | 37.4% | 62.6% | -0.5 | 2026-11-30 | TBD |
+| 2026-12-03 | 20:00 | Fulham | Tottenham | 1069.42 | 1086.21 | 38.4% | 61.6% | -0.5 | 2026-11-30 | TBD |
 
 Win probabilities use a two-outcome Elo approximation; draws are not separately modeled. Negative Home Spread favors the home team; positive favors the away team.
 
