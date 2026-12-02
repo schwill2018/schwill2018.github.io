@@ -8,9 +8,9 @@ categories: [sports]
 tags: [Sports Analytics, Premier League, Elo Ratings, Forecasting]
 ---
 
-Current Premier League Elo rankings as of **2026-11-30**.
+Current Premier League Elo rankings as of **2026-12-02**.
 
-Latest completed match in the source: **2026-11-29**.
+Latest completed match in the source: **2026-12-01**.
 
 | Rank | Team | Elo | Elo Δ | Rank Δ |
 | ---: | --- | ---: | ---: | ---: |
@@ -31,9 +31,9 @@ Latest completed match in the source: **2026-11-29**.
 | 15 | Fulham | 1069.42 | -10.33 | +0 |
 | 16 | Hull | 1023.89 | +14.30 | +0 |
 | 17 | Sunderland | 1005.74 | -21.98 | +0 |
-| 18 | Coventry | 987.21 | -10.45 | +0 |
+| 18 | Coventry | 999.84 | +12.63 | +0 |
 | 19 | Crystal Palace | 968.46 | -14.30 | +0 |
-| 20 | Ipswich | 934.93 | +5.26 | +0 |
+| 20 | Ipswich | 922.30 | -12.63 | +0 |
 
 Elo Δ is the change from each team's latest completed game this season. Rank Δ is places gained (+) or lost (−) since the start of Matchday 13; 0 means unchanged.
 
@@ -43,7 +43,7 @@ Matchday **13 of 38**. Kickoff times are UK local time.
 
 | Date | Time | Away | Home | Away Elo | Home Elo | Away Win Probability | Home Win Probability | Home Spread | Forecast Date | Outcome |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| 2026-12-01 | 20:00 | Ipswich | Coventry | 934.93 | 987.21 | 33.7% | 66.3% | -0.5 | 2026-11-30 | TBD |
+| 2026-12-01 | 20:00 | Ipswich | Coventry | 934.93 | 987.21 | 33.7% | 66.3% | -0.5 | 2026-11-30 | Coventry (2–0 home–away) |
 | 2026-12-02 | 19:30 | Crystal Palace | Chelsea | 968.46 | 1071.02 | 27.6% | 72.4% | -0.5 | 2026-11-30 | TBD |
 | 2026-12-02 | 19:30 | Nott&#x27;m Forest | Hull | 1095.75 | 1023.89 | 51.0% | 49.0% | +0.0 | 2026-11-30 | TBD |
 | 2026-12-02 | 19:30 | Sunderland | Liverpool | 1005.74 | 1216.26 | 17.0% | 83.0% | -1.0 | 2026-11-30 | TBD |
