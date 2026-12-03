@@ -48,7 +48,7 @@ Elo Δ is the change from each team's latest completed game. Rank Δ is places g
 
 ## Weekly Predictions
 
-NFL Week 13: forecasts as of **2026-12-01**.
+NFL Week 13: forecasts as of **2026-12-03**.
 
 | Date | Away | Home | Away Elo | Home Elo | Away Win Probability | Home Win Probability | Home Spread | Outcome |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
