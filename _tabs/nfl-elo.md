@@ -13,38 +13,38 @@ Current NFL Elo rankings as of **latest available update**.
 | ---: | --- | ---: | ---: | ---: | --- | --- |
 | 1 | BUF | 1196.14 | +8.59 | +0 | AFC | AFC East |
 | 2 | SF | 1176.73 | +11.09 | +0 | NFC | NFC West |
-| 3 | CHI | 1146.47 | +17.38 | +2 | NFC | NFC North |
-| 4 | LA | 1128.46 | +18.19 | +4 | NFC | NFC West |
-| 5 | SEA | 1121.17 | -11.09 | -2 | NFC | NFC West |
-| 6 | JAX | 1118.47 | +6.39 | +1 | AFC | AFC South |
-| 7 | DET | 1106.42 | -17.38 | -1 | NFC | NFC North |
-| 8 | CIN | 1095.69 | +9.88 | +2 | AFC | AFC North |
-| 9 | MIN | 1095.42 | +12.91 | +2 | NFC | NFC North |
-| 10 | DEN | 1090.74 | -40.23 | -6 | AFC | AFC West |
-| 11 | KC | 1082.99 | -8.59 | -2 | AFC | AFC West |
-| 12 | PIT | 1059.20 | +40.23 | +3 | AFC | AFC North |
-| 13 | NE | 1043.37 | +20.19 | +1 | AFC | AFC East |
-| 14 | HOU | 1038.28 | +1.75 | -1 | AFC | AFC South |
-| 15 | GB | 1021.31 | -18.19 | -3 | NFC | NFC North |
+| 3 | CHI | 1146.47 | +17.38 | +0 | NFC | NFC North |
+| 4 | SEA | 1121.17 | -11.09 | +1 | NFC | NFC West |
+| 5 | JAX | 1118.47 | +6.39 | +1 | AFC | AFC South |
+| 6 | KC | 1109.06 | +26.07 | +5 | AFC | AFC West |
+| 7 | DET | 1106.42 | -17.38 | +0 | NFC | NFC North |
+| 8 | LA | 1102.39 | -26.07 | -4 | NFC | NFC West |
+| 9 | CIN | 1095.69 | +9.88 | -1 | AFC | AFC North |
+| 10 | MIN | 1095.42 | +12.91 | -1 | NFC | NFC North |
+| 11 | DEN | 1090.74 | -40.23 | -1 | AFC | AFC West |
+| 12 | PIT | 1059.20 | +40.23 | +0 | AFC | AFC North |
+| 13 | NE | 1043.37 | +20.19 | +0 | AFC | AFC East |
+| 14 | HOU | 1038.28 | +1.75 | +0 | AFC | AFC South |
+| 15 | GB | 1021.31 | -18.19 | +0 | NFC | NFC North |
 | 16 | NYG | 1003.88 | +12.00 | +0 | NFC | NFC East |
-| 17 | CAR | 987.53 | +35.94 | +4 | NFC | NFC South |
-| 18 | WAS | 982.94 | +18.09 | +1 | NFC | NFC East |
-| 19 | DAL | 966.79 | -9.11 | -1 | NFC | NFC East |
-| 20 | TB | 951.49 | -35.94 | -3 | NFC | NFC South |
-| 21 | CLE | 944.81 | -18.35 | -1 | AFC | AFC North |
+| 17 | CAR | 987.53 | +35.94 | +0 | NFC | NFC South |
+| 18 | WAS | 982.94 | +18.09 | +0 | NFC | NFC East |
+| 19 | DAL | 966.79 | -9.11 | +0 | NFC | NFC East |
+| 20 | TB | 951.49 | -35.94 | +0 | NFC | NFC South |
+| 21 | CLE | 944.81 | -18.35 | +0 | AFC | AFC North |
 | 22 | BAL | 930.46 | -1.75 | +0 | AFC | AFC North |
-| 23 | PHI | 921.92 | +9.11 | +1 | NFC | NFC East |
-| 24 | LV | 915.65 | +18.35 | +2 | AFC | AFC West |
-| 25 | ATL | 915.24 | -12.91 | -2 | NFC | NFC South |
-| 26 | NO | 891.00 | -9.88 | -1 | NFC | NFC South |
-| 27 | NYJ | 886.36 | +26.56 | +2 | AFC | AFC East |
-| 28 | IND | 870.54 | -12.00 | -1 | AFC | AFC South |
-| 29 | LAC | 848.89 | -20.19 | -1 | AFC | AFC West |
+| 23 | PHI | 921.92 | +9.11 | +0 | NFC | NFC East |
+| 24 | LV | 915.65 | +18.35 | +0 | AFC | AFC West |
+| 25 | ATL | 915.24 | -12.91 | +0 | NFC | NFC South |
+| 26 | NO | 891.00 | -9.88 | +0 | NFC | NFC South |
+| 27 | NYJ | 886.36 | +26.56 | +0 | AFC | AFC East |
+| 28 | IND | 870.54 | -12.00 | +0 | AFC | AFC South |
+| 29 | LAC | 848.89 | -20.19 | +0 | AFC | AFC West |
 | 30 | ARI | 840.39 | -18.09 | +0 | NFC | NFC West |
 | 31 | MIA | 824.73 | -26.56 | +0 | AFC | AFC East |
 | 32 | TEN | 800.30 | -6.39 | +0 | AFC | AFC South |
 
-Elo Δ is the change from each team's latest completed game. Rank Δ is places gained (+) or lost (−) since the start of Week 12 of 2026; 0 means unchanged.
+Elo Δ is the change from each team's latest completed game. Rank Δ is places gained (+) or lost (−) since the start of Week 13 of 2026; 0 means unchanged.
 
 ## Weekly Predictions
 
@@ -52,7 +52,7 @@ NFL Week 13: forecasts as of **2026-12-03**.
 
 | Date | Away | Home | Away Elo | Home Elo | Away Win Probability | Home Win Probability | Home Spread | Outcome |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 2026-12-03 | KC | LA | 1082.99 | 1128.46 | 39.4% | 60.6% | -3.0 | TBD |
+| 2026-12-03 | KC | LA | 1082.99 | 1128.46 | 39.4% | 60.6% | -3.0 | KC |
 | 2026-12-06 | CIN | CLE | 1095.69 | 944.81 | 66.9% | 33.1% | +5.5 | TBD |
 | 2026-12-06 | DET | ATL | 1106.42 | 915.24 | 71.8% | 28.2% | +7.0 | TBD |
 | 2026-12-06 | GB | NO | 1021.31 | 891.00 | 64.2% | 35.8% | +4.5 | TBD |
