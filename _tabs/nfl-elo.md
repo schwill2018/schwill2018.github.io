@@ -11,36 +11,36 @@ Current NFL Elo rankings as of **latest available update**.
 
 | Rank | Team | Elo | Elo Δ | Rank Δ | Conference | Division |
 | ---: | --- | ---: | ---: | ---: | --- | --- |
-| 1 | SF | 1190.42 | +13.69 | +0 | NFC | NFC West |
-| 2 | BUF | 1180.52 | -15.62 | +0 | AFC | AFC East |
+| 1 | SF | 1208.20 | +17.78 | +0 | NFC | NFC West |
+| 2 | BUF | 1189.59 | +9.08 | +0 | AFC | AFC East |
 | 3 | CHI | 1175.00 | +4.50 | +0 | NFC | NFC North |
-| 4 | SEA | 1136.88 | +15.71 | +0 | NFC | NFC West |
+| 4 | SEA | 1153.51 | +16.64 | +0 | NFC | NFC West |
 | 5 | DET | 1123.08 | +5.10 | +0 | NFC | NFC North |
-| 6 | MIN | 1117.36 | +6.41 | +0 | NFC | NFC North |
-| 7 | DEN | 1105.40 | +5.20 | +2 | AFC | AFC West |
-| 8 | LA | 1102.39 | -26.07 | +0 | NFC | NFC West |
-| 9 | JAX | 1094.43 | -24.04 | +1 | AFC | AFC South |
+| 6 | JAX | 1118.87 | +24.44 | +4 | AFC | AFC South |
+| 7 | MIN | 1117.36 | +6.41 | -1 | NFC | NFC North |
+| 8 | DEN | 1105.40 | +5.20 | +1 | AFC | AFC West |
+| 9 | LA | 1084.61 | -17.78 | -1 | NFC | NFC West |
 | 10 | KC | 1083.03 | -26.02 | -3 | AFC | AFC West |
 | 11 | CIN | 1080.79 | +26.02 | +2 | AFC | AFC North |
-| 12 | PIT | 1070.83 | +11.62 | -1 | AFC | AFC North |
-| 13 | NE | 1052.59 | -6.41 | -1 | AFC | AFC East |
-| 14 | GB | 1039.38 | +18.08 | +0 | NFC | NFC North |
+| 12 | NE | 1052.59 | -6.41 | +0 | AFC | AFC East |
+| 13 | PIT | 1046.39 | -24.44 | -2 | AFC | AFC North |
+| 14 | GB | 1030.30 | -9.08 | +0 | NFC | NFC North |
 | 15 | HOU | 1017.70 | -8.96 | +0 | AFC | AFC South |
 | 16 | CLE | 1003.54 | +17.81 | +1 | AFC | AFC North |
-| 17 | NYG | 990.20 | -13.69 | -1 | NFC | NFC East |
-| 18 | CAR | 989.67 | +17.68 | +0 | NFC | NFC South |
+| 17 | CAR | 989.67 | +17.68 | +1 | NFC | NFC South |
+| 18 | NYG | 973.56 | -16.64 | -2 | NFC | NFC East |
 | 19 | TB | 971.54 | +6.81 | +0 | NFC | NFC South |
 | 20 | WAS | 960.25 | +8.96 | +0 | NFC | NFC East |
 | 21 | DAL | 951.08 | -15.71 | +0 | NFC | NFC East |
 | 22 | BAL | 923.65 | -6.81 | +0 | AFC | AFC North |
-| 23 | LV | 915.65 | +18.35 | +0 | AFC | AFC West |
-| 24 | IND | 912.06 | +41.52 | +4 | AFC | AFC South |
-| 25 | ATL | 885.88 | -17.81 | +0 | NFC | NFC South |
-| 26 | NYJ | 881.16 | -5.20 | +0 | AFC | AFC East |
+| 23 | IND | 912.06 | +41.52 | +5 | AFC | AFC South |
+| 24 | ATL | 885.88 | -17.81 | +1 | NFC | NFC South |
+| 25 | NYJ | 881.16 | -5.20 | +1 | AFC | AFC East |
+| 26 | LAC | 879.25 | +43.60 | +4 | AFC | AFC West |
 | 27 | PHI | 872.24 | -41.52 | -3 | NFC | NFC East |
-| 28 | NO | 855.24 | -17.68 | -1 | NFC | NFC South |
-| 29 | ARI | 848.56 | +8.17 | +0 | NFC | NFC West |
-| 30 | LAC | 835.65 | -13.24 | +0 | AFC | AFC West |
+| 28 | LV | 872.04 | -43.60 | -5 | AFC | AFC West |
+| 29 | NO | 855.24 | -17.68 | -2 | NFC | NFC South |
+| 30 | ARI | 848.56 | +8.17 | -1 | NFC | NFC West |
 | 31 | TEN | 826.85 | -5.10 | +0 | AFC | AFC South |
 | 32 | MIA | 810.77 | -4.50 | +0 | AFC | AFC East |
 
@@ -48,25 +48,26 @@ Elo Δ is the change from each team's latest completed game. Rank Δ is places g
 
 ## Weekly Predictions
 
-NFL Week 14: forecasts as of **2026-12-10**.
+NFL Week 15: forecasts as of **2026-12-14**.
 
 | Date | Away | Home | Away Elo | Home Elo | Away Win Probability | Home Win Probability | Home Spread | Outcome |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 2026-12-10 | MIN | NE | 1110.96 | 1059.00 | 53.3% | 46.7% | +1.0 | MIN |
-| 2026-12-13 | ATL | CLE | 903.69 | 985.73 | 34.5% | 65.5% | -5.0 | CLE |
-| 2026-12-13 | CHI | MIA | 1170.51 | 815.27 | 86.7% | 13.3% | +14.0 | CHI |
-| 2026-12-13 | DEN | NYJ | 1100.19 | 886.36 | 74.3% | 25.7% | +8.0 | DEN |
-| 2026-12-13 | HOU | WAS | 1026.66 | 951.29 | 56.6% | 43.4% | +2.0 | WAS |
-| 2026-12-13 | IND | PHI | 870.54 | 913.76 | 39.8% | 60.2% | -3.0 | IND |
-| 2026-12-13 | KC | CIN | 1109.06 | 1054.77 | 53.6% | 46.4% | +1.0 | CIN |
-| 2026-12-13 | NO | CAR | 872.92 | 971.99 | 32.4% | 67.6% | -5.5 | CAR |
-| 2026-12-13 | TB | BAL | 964.72 | 930.46 | 50.8% | 49.2% | 0.0 | TB |
-| 2026-12-13 | TEN | DET | 831.95 | 1117.97 | 14.0% | 86.0% | -13.5 | DET |
-| 2026-12-13 | LAC | LV | 835.65 | 915.65 | 34.8% | 65.2% | -4.5 | TBD |
-| 2026-12-13 | LA | SF | 1102.39 | 1190.42 | 33.8% | 66.2% | -5.0 | TBD |
-| 2026-12-13 | NYG | SEA | 990.20 | 1136.88 | 26.7% | 73.3% | -7.5 | TBD |
-| 2026-12-13 | BUF | GB | 1180.52 | 1039.38 | 65.6% | 34.4% | +5.0 | TBD |
-| 2026-12-14 | PIT | JAX | 1070.83 | 1094.43 | 42.5% | 57.5% | -2.5 | TBD |
+| 2026-12-17 | SF | LAC | 1208.20 | 879.25 | 84.9% | 15.1% | +13.0 | TBD |
+| 2026-12-19 | SEA | PHI | 1153.51 | 872.24 | 81.0% | 19.0% | +11.0 | TBD |
+| 2026-12-19 | CHI | BUF | 1175.00 | 1189.59 | 43.8% | 56.2% | -2.0 | TBD |
+| 2026-12-20 | ATL | WAS | 885.88 | 960.25 | 35.5% | 64.5% | -4.5 | TBD |
+| 2026-12-20 | BAL | PIT | 923.65 | 1046.39 | 29.5% | 70.5% | -6.5 | TBD |
+| 2026-12-20 | CIN | CAR | 1080.79 | 989.67 | 58.8% | 41.2% | +2.5 | TBD |
+| 2026-12-20 | CLE | NYG | 1003.54 | 973.56 | 50.1% | 49.9% | 0.0 | TBD |
+| 2026-12-20 | IND | TEN | 912.06 | 826.85 | 58.0% | 42.0% | +2.5 | TBD |
+| 2026-12-20 | JAX | HOU | 1118.87 | 1017.70 | 60.2% | 39.8% | +3.0 | TBD |
+| 2026-12-20 | MIA | GB | 810.77 | 1030.30 | 19.3% | 80.7% | -11.0 | TBD |
+| 2026-12-20 | NO | TB | 855.24 | 971.54 | 30.2% | 69.8% | -6.5 | TBD |
+| 2026-12-20 | NYJ | ARI | 881.16 | 848.56 | 50.5% | 49.5% | 0.0 | TBD |
+| 2026-12-20 | DAL | LA | 951.08 | 1084.61 | 28.2% | 71.8% | -7.0 | TBD |
+| 2026-12-20 | DEN | LV | 1105.40 | 872.04 | 76.4% | 23.6% | +9.0 | TBD |
+| 2026-12-20 | DET | MIN | 1123.08 | 1117.36 | 46.7% | 53.3% | -1.0 | TBD |
+| 2026-12-21 | NE | KC | 1052.59 | 1083.03 | 41.5% | 58.5% | -2.5 | TBD |
 
 Negative Home Spread favors the home team; positive favors the away team.
 
