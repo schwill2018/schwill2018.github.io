@@ -12,9 +12,9 @@ Current NFL Elo rankings as of **latest available update**.
 | Rank | Team | Elo | Elo Δ | Rank Δ | Conference | Division |
 | ---: | --- | ---: | ---: | ---: | --- | --- |
 | 1 | SF | 1214.58 | +6.37 | +0 | NFC | NFC West |
-| 2 | BUF | 1189.59 | +9.08 | +0 | AFC | AFC East |
-| 3 | CHI | 1175.00 | +4.50 | +0 | NFC | NFC North |
-| 4 | SEA | 1153.51 | +16.64 | +0 | NFC | NFC West |
+| 2 | BUF | 1206.29 | +16.70 | +0 | AFC | AFC East |
+| 3 | SEA | 1160.99 | +7.48 | +1 | NFC | NFC West |
+| 4 | CHI | 1158.30 | -16.70 | -1 | NFC | NFC North |
 | 5 | DET | 1123.08 | +5.10 | +0 | NFC | NFC North |
 | 6 | JAX | 1118.87 | +24.44 | +0 | AFC | AFC South |
 | 7 | MIN | 1117.36 | +6.41 | +0 | NFC | NFC North |
@@ -37,8 +37,8 @@ Current NFL Elo rankings as of **latest available update**.
 | 24 | ATL | 885.88 | -17.81 | +0 | NFC | NFC South |
 | 25 | NYJ | 881.16 | -5.20 | +0 | AFC | AFC East |
 | 26 | LAC | 872.88 | -6.37 | +0 | AFC | AFC West |
-| 27 | PHI | 872.24 | -41.52 | +0 | NFC | NFC East |
-| 28 | LV | 872.04 | -43.60 | +0 | AFC | AFC West |
+| 27 | LV | 872.04 | -43.60 | +1 | AFC | AFC West |
+| 28 | PHI | 864.76 | -7.48 | -1 | NFC | NFC East |
 | 29 | NO | 855.24 | -17.68 | +0 | NFC | NFC South |
 | 30 | ARI | 848.56 | +8.17 | +0 | NFC | NFC West |
 | 31 | TEN | 826.85 | -5.10 | +0 | AFC | AFC South |
@@ -53,8 +53,8 @@ NFL Week 15: forecasts as of **2026-12-17**.
 | Date | Away | Home | Away Elo | Home Elo | Away Win Probability | Home Win Probability | Home Spread | Outcome |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | 2026-12-17 | SF | LAC | 1208.20 | 879.25 | 84.9% | 15.1% | +13.0 | SF |
-| 2026-12-19 | SEA | PHI | 1153.51 | 872.24 | 81.0% | 19.0% | +11.0 | TBD |
-| 2026-12-19 | CHI | BUF | 1175.00 | 1189.59 | 43.8% | 56.2% | -2.0 | TBD |
+| 2026-12-19 | SEA | PHI | 1153.51 | 872.24 | 81.0% | 19.0% | +11.0 | SEA |
+| 2026-12-19 | CHI | BUF | 1175.00 | 1189.59 | 43.8% | 56.2% | -2.0 | BUF |
 | 2026-12-20 | ATL | WAS | 885.88 | 960.25 | 35.5% | 64.5% | -4.5 | TBD |
 | 2026-12-20 | BAL | PIT | 923.65 | 1046.39 | 29.5% | 70.5% | -6.5 | TBD |
 | 2026-12-20 | CIN | CAR | 1080.79 | 989.67 | 58.8% | 41.2% | +2.5 | TBD |
