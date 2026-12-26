@@ -8,20 +8,20 @@ categories: [sports]
 tags: [Sports Analytics, Premier League, Elo Ratings, Forecasting]
 ---
 
-Current Premier League Elo rankings as of **2026-12-25**.
+Current Premier League Elo rankings as of **2026-12-26**.
 
-Latest completed match in the source: **2026-12-21**.
+Latest completed match in the source: **2026-12-26**.
 
 | Rank | Team | Elo | Elo Δ | Rank Δ |
 | ---: | --- | ---: | ---: | ---: |
 | 1 | Arsenal | 1332.95 | +2.74 | +0 |
 | 2 | Man City | 1278.95 | +4.00 | +0 |
 | 3 | Brighton | 1195.13 | +5.66 | +0 |
-| 4 | Liverpool | 1189.81 | +6.08 | +0 |
-| 5 | Aston Villa | 1180.04 | +21.68 | +0 |
+| 4 | Aston Villa | 1194.70 | +14.66 | +1 |
+| 5 | Liverpool | 1189.81 | +6.08 | -1 |
 | 6 | Brentford | 1167.23 | -40.35 | +0 |
-| 7 | Leeds | 1162.97 | +13.39 | +0 |
-| 8 | Bournemouth | 1149.70 | -8.60 | +0 |
+| 7 | Bournemouth | 1149.70 | -8.60 | +1 |
+| 8 | Leeds | 1148.31 | -14.66 | -1 |
 | 9 | Newcastle | 1145.98 | +40.35 | +0 |
 | 10 | Nott&#x27;m Forest | 1104.78 | +8.72 | +0 |
 | 11 | Chelsea | 1095.92 | -21.68 | +0 |
@@ -43,7 +43,7 @@ Matchday **17 of 38**. Kickoff times are UK local time.
 
 | Date | Time | Away | Home | Away Elo | Home Elo | Away Win Probability | Home Win Probability | Home Spread | Forecast Date | Outcome |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| 2026-12-26 | 12:30 | Leeds | Aston Villa | 1162.97 | 1180.04 | 38.4% | 61.6% | -0.5 | 2026-12-22 | TBD |
+| 2026-12-26 | 12:30 | Leeds | Aston Villa | 1162.97 | 1180.04 | 38.4% | 61.6% | -0.5 | 2026-12-22 | Aston Villa (2–0 home–away) |
 | 2026-12-26 | 15:00 | Sunderland | Everton | 1018.92 | 1056.14 | 35.7% | 64.3% | -0.5 | 2026-12-22 | TBD |
 | 2026-12-26 | 15:00 | Brighton | Fulham | 1195.13 | 1045.09 | 62.0% | 38.0% | +0.5 | 2026-12-22 | TBD |
 | 2026-12-26 | 15:00 | Brentford | Ipswich | 1167.23 | 896.31 | 76.6% | 23.4% | +1.0 | 2026-12-22 | TBD |
