@@ -11,20 +11,20 @@ Current NFL Elo rankings as of **latest available update**.
 
 | Rank | Team | Elo | Elo Δ | Rank Δ | Conference | Division |
 | ---: | --- | ---: | ---: | ---: | --- | --- |
-| 1 | SF | 1214.58 | +6.37 | +0 | NFC | NFC West |
-| 2 | BUF | 1206.29 | +16.70 | +0 | AFC | AFC East |
-| 3 | SEA | 1160.99 | +7.48 | +0 | NFC | NFC West |
-| 4 | CHI | 1158.30 | -16.70 | +0 | NFC | NFC North |
+| 1 | BUF | 1218.85 | +12.55 | +1 | AFC | AFC East |
+| 2 | SF | 1214.58 | +6.37 | -1 | NFC | NFC West |
+| 3 | SEA | 1175.64 | +14.65 | +0 | NFC | NFC West |
+| 4 | CHI | 1164.50 | +6.20 | +0 | NFC | NFC North |
 | 5 | DET | 1138.03 | +14.95 | +0 | NFC | NFC North |
 | 6 | JAX | 1133.86 | +14.98 | +0 | AFC | AFC South |
-| 7 | DEN | 1108.39 | +2.99 | +0 | AFC | AFC West |
-| 8 | MIN | 1102.41 | -14.95 | +0 | NFC | NFC North |
-| 9 | LA | 1095.53 | +10.91 | +0 | NFC | NFC West |
+| 7 | MIN | 1102.41 | -14.95 | +1 | NFC | NFC North |
+| 8 | DEN | 1095.83 | -12.55 | -1 | AFC | AFC West |
+| 9 | LA | 1080.88 | -14.65 | +0 | NFC | NFC West |
 | 10 | NE | 1069.25 | +16.66 | +0 | AFC | AFC East |
 | 11 | KC | 1066.37 | -16.66 | +0 | AFC | AFC West |
 | 12 | CIN | 1041.33 | -39.46 | +0 | AFC | AFC North |
-| 13 | GB | 1041.03 | +10.72 | +0 | NFC | NFC North |
-| 14 | PIT | 1037.14 | -9.25 | +0 | AFC | AFC North |
+| 13 | PIT | 1037.14 | -9.25 | +1 | AFC | AFC North |
+| 14 | GB | 1034.82 | -6.20 | -1 | NFC | NFC North |
 | 15 | CAR | 1029.14 | +39.46 | +0 | NFC | NFC South |
 | 16 | HOU | 1013.39 | +10.68 | +0 | AFC | AFC South |
 | 17 | NYG | 995.61 | +22.05 | +0 | NFC | NFC East |
@@ -53,9 +53,9 @@ NFL Week 16: forecasts as of **2026-12-24**.
 | Date | Away | Home | Away Elo | Home Elo | Away Win Probability | Home Win Probability | Home Spread | Outcome |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | 2026-12-24 | HOU | PHI | 1002.71 | 864.76 | 65.2% | 34.8% | +4.5 | HOU |
-| 2026-12-25 | GB | CHI | 1041.03 | 1158.30 | 30.1% | 69.9% | -6.5 | TBD |
-| 2026-12-25 | BUF | DEN | 1206.29 | 1108.39 | 59.8% | 40.2% | +3.0 | TBD |
-| 2026-12-25 | LA | SEA | 1095.53 | 1160.99 | 36.7% | 63.3% | -4.0 | TBD |
+| 2026-12-25 | GB | CHI | 1041.03 | 1158.30 | 30.1% | 69.9% | -6.5 | CHI |
+| 2026-12-25 | BUF | DEN | 1206.29 | 1108.39 | 59.8% | 40.2% | +3.0 | BUF |
+| 2026-12-25 | LA | SEA | 1095.53 | 1160.99 | 36.7% | 63.3% | -4.0 | SEA |
 | 2026-12-26 | CIN | IND | 1041.33 | 888.88 | 67.1% | 32.9% | +5.5 | TBD |
 | 2026-12-26 | WAS | MIN | 950.87 | 1102.41 | 26.1% | 73.9% | -8.0 | TBD |
 | 2026-12-27 | ARI | NO | 818.02 | 893.57 | 35.4% | 64.6% | -4.5 | TBD |
