@@ -17,27 +17,27 @@ Current NFL Elo rankings as of **latest available update**.
 | 4 | CHI | 1164.50 | +6.20 | +0 | NFC | NFC North |
 | 5 | DET | 1138.03 | +14.95 | +0 | NFC | NFC North |
 | 6 | JAX | 1133.86 | +14.98 | +0 | AFC | AFC South |
-| 7 | MIN | 1102.41 | -14.95 | +1 | NFC | NFC North |
-| 8 | DEN | 1095.83 | -12.55 | -1 | AFC | AFC West |
-| 9 | LA | 1080.88 | -14.65 | +0 | NFC | NFC West |
-| 10 | NE | 1069.25 | +16.66 | +0 | AFC | AFC East |
+| 7 | DEN | 1095.83 | -12.55 | +0 | AFC | AFC West |
+| 8 | LA | 1080.88 | -14.65 | +1 | NFC | NFC West |
+| 9 | NE | 1069.25 | +16.66 | +1 | AFC | AFC East |
+| 10 | MIN | 1068.94 | -33.47 | -2 | NFC | NFC North |
 | 11 | KC | 1066.37 | -16.66 | +0 | AFC | AFC West |
-| 12 | CIN | 1041.33 | -39.46 | +0 | AFC | AFC North |
+| 12 | CIN | 1059.70 | +18.37 | +0 | AFC | AFC North |
 | 13 | PIT | 1037.14 | -9.25 | +1 | AFC | AFC North |
 | 14 | GB | 1034.82 | -6.20 | -1 | NFC | NFC North |
 | 15 | CAR | 1029.14 | +39.46 | +0 | NFC | NFC South |
 | 16 | HOU | 1013.39 | +10.68 | +0 | AFC | AFC South |
 | 17 | NYG | 995.61 | +22.05 | +0 | NFC | NFC East |
-| 18 | CLE | 981.49 | -22.05 | +0 | AFC | AFC North |
-| 19 | WAS | 950.87 | -9.38 | +0 | NFC | NFC East |
+| 18 | WAS | 984.34 | +33.47 | +1 | NFC | NFC East |
+| 19 | CLE | 981.49 | -22.05 | -1 | AFC | AFC North |
 | 20 | DAL | 940.17 | -10.91 | +0 | NFC | NFC East |
 | 21 | TB | 933.21 | -38.33 | +0 | NFC | NFC South |
 | 22 | BAL | 932.89 | +9.25 | +0 | AFC | AFC North |
 | 23 | NYJ | 911.71 | +30.54 | +0 | AFC | AFC East |
 | 24 | ATL | 895.25 | +9.38 | +0 | NFC | NFC South |
 | 25 | NO | 893.57 | +38.33 | +0 | NFC | NFC South |
-| 26 | IND | 888.88 | -23.18 | +0 | AFC | AFC South |
-| 27 | LAC | 872.88 | -6.37 | +0 | AFC | AFC West |
+| 26 | LAC | 872.88 | -6.37 | +1 | AFC | AFC West |
+| 27 | IND | 870.51 | -18.37 | -1 | AFC | AFC South |
 | 28 | LV | 869.05 | -2.99 | +0 | AFC | AFC West |
 | 29 | PHI | 854.08 | -10.68 | +0 | NFC | NFC East |
 | 30 | TEN | 850.02 | +23.18 | +0 | AFC | AFC South |
@@ -56,8 +56,8 @@ NFL Week 16: forecasts as of **2026-12-24**.
 | 2026-12-25 | GB | CHI | 1041.03 | 1158.30 | 30.1% | 69.9% | -6.5 | CHI |
 | 2026-12-25 | BUF | DEN | 1206.29 | 1108.39 | 59.8% | 40.2% | +3.0 | BUF |
 | 2026-12-25 | LA | SEA | 1095.53 | 1160.99 | 36.7% | 63.3% | -4.0 | SEA |
-| 2026-12-26 | CIN | IND | 1041.33 | 888.88 | 67.1% | 32.9% | +5.5 | TBD |
-| 2026-12-26 | WAS | MIN | 950.87 | 1102.41 | 26.1% | 73.9% | -8.0 | TBD |
+| 2026-12-26 | CIN | IND | 1041.33 | 888.88 | 67.1% | 32.9% | +5.5 | CIN |
+| 2026-12-26 | WAS | MIN | 950.87 | 1102.41 | 26.1% | 73.9% | -8.0 | WAS |
 | 2026-12-27 | ARI | NO | 818.02 | 893.57 | 35.4% | 64.6% | -4.5 | TBD |
 | 2026-12-27 | CAR | PIT | 1029.14 | 1037.14 | 44.7% | 55.3% | -1.5 | TBD |
 | 2026-12-27 | CLE | BAL | 981.49 | 932.89 | 52.8% | 47.2% | +1.0 | TBD |
